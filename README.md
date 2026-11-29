@@ -9,4 +9,14 @@ Cool kakoiii.. ^_^
 <li> git config --list</li>
 <li> cd your-directory</li>
 <li> git clone https://github/your-name/repo </li>
+<li> cd repo_name</li>
+<li> git code . <small>(vs code)</small>
+<li> git add . </li>
+<li> git commit -m "update-msg"
+<li> git push </li>
+<li> git log --oneline </li>
+<li> git status </li>
+<li> git restore file_name.extension </li>
+<li> git revert commit_code </li>
 </ul>
+<i><small> sometimes there'll be merge conflits while reverting iykyk </i></small>
