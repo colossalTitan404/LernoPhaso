@@ -7,4 +7,6 @@ Cool kakoiii.. ^_^
 <li> git config --global user.name "user-name" </li>
 <li> git config --global user.email "user-email" </li>
 <li> git config --list</li>
+<li> cd your-directory</li>
+<li> git clone https://github/your-name/repo </li>
 </ul>
